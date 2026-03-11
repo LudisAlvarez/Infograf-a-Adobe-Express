@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infografía Adobe Express IA</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  background:#0f0f0f;
+  font-family:'Outfit',sans-serif;
+  color:#fff;
+}
+
+/* ─── INFOGRAFÍA WRAPPER ─── */
+.infografia{
+  width:900px;
+  margin:0 auto;
+  padding:0 0 60px;
+}
+
+/* ─── CABECERA ─── */
+.header{
+  background:linear-gradient(135deg,#e8002d 0%,#ff6a00 50%,#ffd000 100%);
+  padding:48px 56px 40px;
+  position:relative;
+  overflow:hidden;
+}
+.header::before{
+  content:'';
+  position:absolute;
+  right:-60px; top:-60px;
+  width:300px; height:300px;
+  border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.header::after{
+  content:'';
+  position:absolute;
+  right:60px; bottom:-80px;
+  width:200px; height:200px;
+  border-radius:50%;
+  background:rgba(255,255,255,.06);
+}
+.header-top{display:flex;align-items:center;gap:24px;margin-bottom:20px;}
+.adobe-logo{
+  background:#fff;
+  border-radius:16px;
+  width:72px; height:72px;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.header-kicker{
+  font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;
+  opacity:.85;margin-bottom:6px;
+}
+.header-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:64px; line-height:.9;
+  letter-spacing:1px;
+}
+.header-sub{
+  font-size:16px; opacity:.9; line-height:1.5; max-width:560px;
+}
+.header-meta{
+  display:flex;gap:16px;margin-top:20px;flex-wrap:wrap;
+}
+.meta-pill{
+  background:rgba(0,0,0,.25);
+  border-radius:100px;
+  padding:5px 14px;
+  font-size:12px; font-weight:600;
+}
+
+/* ─── SECCIÓN GENÉRICA ─── */
+.seccion{padding:0 56px;margin-top:40px;}
+.sec-titulo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:13px; letter-spacing:4px; text-transform:uppercase;
+  color:#ff6a00; margin-bottom:6px;
+}
+.sec-h2{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:36px; line-height:1; margin-bottom:20px;
+  color:#fff;
+}
+
+/* ─── BLOQUE QUÉ ES ─── */
+.que-es{
+  display:grid;grid-template-columns:1fr 1fr;gap:20px;
+}
+.que-es-texto{
+  background:#1a1a1a;border:1px solid #2a2a2a;border-radius:20px;
+  padding:28px;
+}
+.que-es-texto h3{font-size:18px;font-weight:700;margin-bottom:12px;color:#fff;}
+.que-es-texto p{font-size:14px;color:#aaa;line-height:1.7;}
+.tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;}
+.tag{padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;}
+.tred{background:rgba(232,0,45,.15);color:#ff4d6d;border:1px solid rgba(232,0,45,.3);}
+.torg{background:rgba(255,106,0,.15);color:#ff8c42;border:1px solid rgba(255,106,0,.3);}
+.tgrn{background:rgba(50,215,75,.15);color:#50e070;border:1px solid rgba(50,215,75,.3);}
+.tblu{background:rgba(10,132,255,.15);color:#4da6ff;border:1px solid rgba(10,132,255,.3);}
+
+/* SVG ilustración "qué es" */
+.que-es-img{
+  background:#1a1a1a;border:1px solid #2a2a2a;border-radius:20px;
+  overflow:hidden;display:flex;align-items:center;justify-content:center;
+  min-height:220px;
+}
+
+/* ─── VIDEO ─── */
+.video-wrap{
+  border-radius:20px;overflow:hidden;
+  border:1px solid #2a2a2a;
+  position:relative;width:100%;aspect-ratio:16/9;
+}
+.video-wrap iframe{width:100%;height:100%;border:none;display:block;}
+.video-label{
+  background:#1a1a1a;border:1px solid #2a2a2a;border-top:none;
+  border-radius:0 0 20px 20px;
+  padding:12px 20px;font-size:13px;color:#888;
+}
+.video-label strong{color:#fff;}
+
+/* ─── HERRAMIENTAS ─── */
+.tools{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+}
+.tool{
+  border-radius:16px;padding:20px 18px;position:relative;overflow:hidden;
+}
+.tool-icon{font-size:30px;margin-bottom:10px;display:block;}
+.tool-nombre{font-weight:700;font-size:15px;margin-bottom:6px;}
+.tool-desc{font-size:12px;line-height:1.6;opacity:.75;}
+.tool-badge{
+  position:absolute;top:14px;right:14px;
+  font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  padding:3px 8px;border-radius:6px;
+}
+.tool-d{ background:linear-gradient(135deg,#1a0800,#2a1000);border:1px solid #3a1500;}
+.tool-d .tool-badge{background:rgba(255,106,0,.2);color:#ff8c42;}
+.tool-v{ background:linear-gradient(135deg,#000d1a,#001a2e);border:1px solid #00294a;}
+.tool-v .tool-badge{background:rgba(10,132,255,.2);color:#4da6ff;}
+.tool-a{ background:linear-gradient(135deg,#000f08,#001a10);border:1px solid #002a18;}
+.tool-a .tool-badge{background:rgba(50,215,75,.2);color:#50e070;}
+.tool-ia{background:linear-gradient(135deg,#0d001a,#1a0030);border:1px solid #280050;}
+.tool-ia .tool-badge{background:rgba(191,90,242,.2);color:#d080ff;}
+.tool-so{background:linear-gradient(135deg,#1a0010,#2a0020);border:1px solid #3a0030;}
+.tool-so .tool-badge{background:rgba(232,0,45,.2);color:#ff4d6d;}
+.tool-rs{background:linear-gradient(135deg,#0a0a00,#1a1a00);border:1px solid #2a2a00;}
+.tool-rs .tool-badge{background:rgba(255,214,10,.2);color:#ffd60a;}
+
+/* ─── AUDIO ─── */
+.audio-bloque{
+  background:linear-gradient(135deg,#0d001a,#001020);
+  border:1px solid #2a2a2a;border-radius:20px;padding:32px;
+}
+.audio-bloque h3{
+  font-family:'Bebas Neue',sans-serif;font-size:26px;
+  background:linear-gradient(135deg,#bf5af2,#0a84ff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  margin-bottom:6px;
+}
+.audio-bloque p{font-size:13px;color:#888;margin-bottom:18px;}
+.audio-btns{display:flex;gap:10px;margin-bottom:16px;}
+.btn-play{
+  background:linear-gradient(135deg,#bf5af2,#0a84ff);
+  border:none;color:#fff;padding:11px 22px;border-radius:10px;
+  font-size:14px;font-weight:700;cursor:pointer;font-family:'Outfit',sans-serif;
+  transition:opacity .2s;
+}
+.btn-play:hover{opacity:.85;}
+.btn-stop{
+  background:#222;border:none;color:#888;padding:11px 18px;border-radius:10px;
+  font-size:14px;cursor:pointer;font-family:'Outfit',sans-serif;
+}
+.audio-pasos{
+  background:rgba(191,90,242,.08);border:1px solid rgba(191,90,242,.25);
+  border-radius:12px;padding:16px 20px;
+}
+.audio-pasos p{font-size:13px;color:#ccc;line-height:1.8;margin:0;}
+.audio-pasos strong{color:#bf5af2;}
+#ast{font-size:12px;color:#bf5af2;min-height:16px;margin-top:6px;}
+
+/* ─── PASOS ─── */
+.pasos-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;}
+.paso{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:20px 12px;position:relative;
+}
+.paso:not(:last-child)::after{
+  content:'→';
+  position:absolute;right:-10px;top:28px;
+  font-size:18px;color:#ff6a00;font-weight:900;
+  z-index:2;
+}
+.paso-num{
+  width:48px;height:48px;
+  background:linear-gradient(135deg,#e8002d,#ff6a00);
+  border-radius:50%;
+  font-family:'Bebas Neue',sans-serif;font-size:24px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:10px;flex-shrink:0;
+}
+.paso h4{font-size:12px;font-weight:700;margin-bottom:6px;color:#fff;}
+.paso p{font-size:11px;color:#888;line-height:1.5;}
+
+/* ─── BENEFICIOS ─── */
+.bens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.ben{
+  background:#1a1a1a;border:1px solid #2a2a2a;border-radius:16px;
+  padding:20px 18px;text-align:center;
+}
+.ben-n{
+  font-family:'Bebas Neue',sans-serif;font-size:44px;
+  background:linear-gradient(135deg,#ff6a00,#ffd000);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  display:block;line-height:1;margin-bottom:6px;
+}
+.ben-t{font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;}
+.ben-s{font-size:12px;color:#888;}
+
+/* ─── RÚBRICA ─── */
+.rubrica{
+  background:#1a1a1a;border:1px solid #2a2a2a;border-radius:20px;
+  overflow:hidden;
+}
+.rub-head{
+  display:grid;grid-template-columns:160px repeat(4,1fr);
+  background:#111;border-bottom:1px solid #222;
+}
+.rub-head div{padding:12px 14px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#666;}
+.rub-head div:first-child{color:#fff;}
+.rh1{color:#32d74b !important;} .rh2{color:#0a84ff !important;} .rh3{color:#ffd60a !important;} .rh4{color:#ff3b30 !important;}
+.rub-row{display:grid;grid-template-columns:160px repeat(4,1fr);border-bottom:1px solid #1e1e1e;}
+.rub-row:last-child{border-bottom:none;}
+.rub-row div{padding:12px 14px;font-size:12px;color:#999;line-height:1.5;border-right:1px solid #1e1e1e;}
+.rub-row div:last-child{border-right:none;}
+.rc{font-weight:700;color:#fff !important;font-size:13px !important;}
+.rpct{display:inline-block;font-size:10px;background:rgba(255,106,0,.15);color:#ff8c42;padding:2px 6px;border-radius:4px;margin-top:3px;}
+
+/* ─── FOOTER ─── */
+.footer{
+  background:linear-gradient(135deg,#e8002d,#ff6a00,#ffd000);
+  margin:40px 0 0;
+  padding:24px 56px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+}
+.footer-left{font-size:13px;line-height:1.7;}
+.footer-left strong{font-size:15px;display:block;}
+.footer-right{font-size:12px;opacity:.8;text-align:right;}
+
+/* ─── SEPARADOR ─── */
+.sep{
+  height:2px;margin:32px 56px 0;
+  background:linear-gradient(90deg,#e8002d,#ff6a00,#ffd000,transparent);
+  border-radius:2px;
+}
+
+@media print{body{background:#fff;}}
+</style>
+</head>
+<body>
+<div class="infografia">
+
+  <!-- ══ CABECERA ══ -->
+  <div class="header">
+    <div class="header-top">
+      <div class="adobe-logo">
+        <!-- SVG Logo Adobe Express -->
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+          <rect width="44" height="44" rx="8" fill="#FF0000"/>
+          <path d="M12 32L20 12L28 32" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15 25H25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="34" cy="14" r="5" fill="white"/>
+          <text x="31" y="18" fill="#FF0000" font-size="9" font-weight="900" font-family="Arial">Ai</text>
+        </svg>
+      </div>
+      <div>
+        <div class="header-kicker">Infografía Multimedia · Sesión 1 · Producción Multimedia</div>
+        <div class="header-title">ADOBE EXPRESS IA</div>
+      </div>
+    </div>
+    <div class="header-sub">Herramienta de diseño con Inteligencia Artificial para crear recursos visuales, videos, animaciones y contenido multimedia educativo sin conocimientos técnicos avanzados.</div>
+    <div class="header-meta">
+      <span class="meta-pill">📚 Universidad de Córdoba</span>
+      <span class="meta-pill">👨‍🏫 Docente: Kerwin Ochoa Cardozo</span>
+      <span class="meta-pill">🎓 Semestre 7 · Lic. en Informática</span>
+      <span class="meta-pill">✍️ Ludis Álvarez · Juan Palomo · Luis González</span>
+    </div>
+  </div>
+
+  <!-- ══ QUÉ ES ══ -->
+  <div class="seccion">
+    <div class="sec-titulo">① ¿Qué es?</div>
+    <div class="sec-h2">DEFINICIÓN Y PROPÓSITO</div>
+    <div class="que-es">
+
+      <div class="que-es-img">
+        <!-- SVG Ilustración propia de interfaz de diseño -->
+        <svg width="360" height="220" viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Fondo pantalla -->
+          <rect width="360" height="220" fill="#111"/>
+          <!-- Barra lateral -->
+          <rect x="0" y="0" width="60" height="220" fill="#1a1a1a"/>
+          <rect x="10" y="20" width="40" height="40" rx="8" fill="#e8002d"/>
+          <rect x="18" y="28" width="24" height="4" rx="2" fill="white"/>
+          <rect x="18" y="36" width="16" height="4" rx="2" fill="rgba(255,255,255,.6)"/>
+          <rect x="18" y="44" width="20" height="4" rx="2" fill="rgba(255,255,255,.4)"/>
+          <!-- Íconos sidebar -->
+          <rect x="16" y="74" width="28" height="28" rx="6" fill="#222"/>
+          <text x="24" y="93" fill="#ff6a00" font-size="14">🎨</text>
+          <rect x="16" y="110" width="28" height="28" rx="6" fill="#222"/>
+          <text x="24" y="129" fill="#0a84ff" font-size="14">🎬</text>
+          <rect x="16" y="146" width="28" height="28" rx="6" fill="#222"/>
+          <text x="24" y="165" fill="#32d74b" font-size="14">✨</text>
+          <rect x="16" y="182" width="28" height="28" rx="6" fill="#222"/>
+          <text x="24" y="201" fill="#bf5af2" font-size="14">🤖</text>
+          <!-- Canvas área -->
+          <rect x="70" y="10" width="200" height="140" rx="10" fill="#1e1e1e" stroke="#333" stroke-width="1"/>
+          <!-- Poster dentro del canvas -->
+          <rect x="80" y="20" width="180" height="120" rx="6" fill="linear-gradient(#2a1a2a,#1a1a3a)"/>
+          <defs>
+            <linearGradient id="g1" x1="80" y1="20" x2="260" y2="140" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e8002d"/>
+              <stop offset="100%" stop-color="#ff6a00"/>
+            </linearGradient>
+          </defs>
+          <rect x="80" y="20" width="180" height="50" rx="6" fill="url(#g1)"/>
+          <rect x="90" y="30" width="100" height="8" rx="3" fill="rgba(255,255,255,.9)"/>
+          <rect x="90" y="44" width="70" height="5" rx="2" fill="rgba(255,255,255,.5)"/>
+          <rect x="90" y="80" width="160" height="6" rx="2" fill="#333"/>
+          <rect x="90" y="92" width="120" height="6" rx="2" fill="#333"/>
+          <rect x="90" y="104" width="140" height="6" rx="2" fill="#333"/>
+          <rect x="90" y="116" width="80" height="6" rx="2" fill="#333"/>
+          <!-- Toolbar derecha -->
+          <rect x="280" y="10" width="70" height="140" rx="8" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+          <text x="291" y="38" fill="#ff6a00" font-size="16">Aa</text>
+          <rect x="290" y="46" width="50" height="1" fill="#333"/>
+          <rect x="294" y="56" width="20" height="20" rx="4" fill="#e8002d"/>
+          <rect x="318" y="56" width="20" height="20" rx="4" fill="#ff6a00"/>
+          <rect x="294" y="82" width="20" height="20" rx="4" fill="#0a84ff"/>
+          <rect x="318" y="82" width="20" height="20" rx="4" fill="#32d74b"/>
+          <rect x="294" y="108" width="44" height="28" rx="6" fill="#e8002d"/>
+          <text x="301" y="126" fill="white" font-size="9" font-weight="bold" font-family="Arial">IA GEN</text>
+          <!-- Label -->
+          <text x="70" y="168" fill="#888" font-size="11" font-family="Arial">Interfaz de Adobe Express IA</text>
+          <text x="70" y="184" fill="#555" font-size="10" font-family="Arial">Editor con plantillas · IA · Multimedia</text>
+        </svg>
+      </div>
+
+      <div class="que-es-texto">
+        <h3>¿Qué es Adobe Express IA?</h3>
+        <p>Aplicación de diseño de <strong style="color:#ff6a00">Adobe</strong> que integra inteligencia artificial generativa <strong style="color:#ff6a00">Firefly</strong> para crear contenido visual y multimedia sin necesidad de ser experto en diseño.</p>
+        <p style="margin-top:10px;">Permite generar imágenes desde texto, editar videos, crear animaciones, infografías y publicaciones en minutos. Se integra con Photoshop, Illustrator y Creative Cloud.</p>
+        <div class="tags">
+          <span class="tag tred">IA Generativa</span>
+          <span class="tag torg">Diseño Web</span>
+          <span class="tag tgrn">Educación</span>
+          <span class="tag tblu">Multimedia</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ VIDEO ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">② Video Tutorial</div>
+    <div class="sec-h2">APRENDE A USARLO AQUÍ</div>
+    <!-- Thumbnail con link directo - funciona siempre sin importar bloqueos de embed -->
+    <a href="https://www.youtube.com/watch?v=2k1V-cVIrAU" target="_blank" style="display:block;text-decoration:none;">
+      <div style="
+        position:relative; width:100%; aspect-ratio:16/9;
+        border-radius:20px; overflow:hidden; cursor:pointer;
+        border:2px solid #ff6a00; background:#111;
+        transition: border-color .3s;
+      ">
+        <!-- Thumbnail del video específico -->
+        <img
+          src="https://img.youtube.com/vi/2k1V-cVIrAU/maxresdefault.jpg"
+          onerror="this.src='https://img.youtube.com/vi/2k1V-cVIrAU/hqdefault.jpg'"
+          style="width:100%;height:100%;object-fit:cover;display:block;"
+          alt="Tutorial Adobe Express IA">
+        <!-- Overlay -->
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,.42);"></div>
+        <!-- Botón play -->
+        <div style="
+          position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+          width:82px;height:82px;border-radius:50%;
+          background:linear-gradient(135deg,#e8002d,#ff6a00);
+          display:flex;align-items:center;justify-content:center;
+          box-shadow:0 0 50px rgba(232,0,45,.6);
+        ">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="white" style="margin-left:7px">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+        <!-- Badge YouTube -->
+        <div style="
+          position:absolute;top:16px;right:16px;
+          background:#FF0000;border-radius:6px;
+          padding:5px 10px;display:flex;align-items:center;gap:6px;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M21.8 8s-.2-1.4-.8-2c-.8-.8-1.6-.8-2-.9C16.2 5 12 5 12 5s-4.2 0-7 .1c-.4.1-1.2.1-2 .9-.6.6-.8 2-.8 2S2 9.6 2 11.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.4.8 2c.8.8 1.8.8 2.2.9C6.8 19 12 19 12 19s4.2 0 7-.2c.4-.1 1.2-.1 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.2v-1.5C22 9.6 21.8 8 21.8 8zM9.8 14.5v-5.5l5.4 2.8-5.4 2.7z"/></svg>
+          <span style="color:white;font-size:12px;font-weight:700;">Ver en YouTube</span>
+        </div>
+        <!-- Info abajo -->
+        <div style="
+          position:absolute;bottom:0;left:0;right:0;
+          background:linear-gradient(transparent,rgba(0,0,0,.9));
+          padding:40px 24px 20px;
+        ">
+          <p style="font-size:11px;color:rgba(255,255,255,.65);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px;">▶ CLIC PARA VER EL VIDEO</p>
+          <p style="font-size:17px;font-weight:700;color:#fff;">Tutorial Adobe Express IA en Español — Paso a paso</p>
+        </div>
+      </div>
+    </a>
+    <div class="video-label">🎬 <strong>Tutorial Adobe Express IA en Español</strong> — Haz clic en la miniatura para abrir el video en YouTube.</div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ HERRAMIENTAS ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">③ Herramientas Principales</div>
+    <div class="sec-h2">6 FUNCIONES CLAVE</div>
+    <div class="tools">
+      <div class="tool tool-d">
+        <span class="tool-icon">🎨</span>
+        <span class="tool-badge">Imagen</span>
+        <div class="tool-nombre">Diseño &amp; Plantillas</div>
+        <p class="tool-desc">Miles de plantillas profesionales para crear afiches, infografías y materiales. La IA adapta el diseño a tu contenido.</p>
+      </div>
+      <div class="tool tool-v">
+        <span class="tool-icon">🎬</span>
+        <span class="tool-badge">Video</span>
+        <div class="tool-nombre">Video Maker</div>
+        <p class="tool-desc">Graba y edita videos. Elimina fondos con IA, añade texto y música. Exporta como Reel, horizontal o cuadrado.</p>
+      </div>
+      <div class="tool tool-a">
+        <span class="tool-icon">✨</span>
+        <span class="tool-badge">Animación</span>
+        <div class="tool-nombre">Publicaciones Animadas</div>
+        <p class="tool-desc">Anima textos, formas e imágenes con efectos como Balanceo y Brisa. Ideal para redes sociales y presentaciones.</p>
+      </div>
+      <div class="tool tool-ia">
+        <span class="tool-icon">🤖</span>
+        <span class="tool-badge">IA Gen</span>
+        <div class="tool-nombre">Asistente IA (Firefly)</div>
+        <p class="tool-desc">Genera imágenes únicas desde texto. Motor Adobe Firefly: seguro, ético y apto para uso educativo y comercial.</p>
+      </div>
+      <div class="tool tool-so">
+        <span class="tool-icon">🔊</span>
+        <span class="tool-badge">Audio</span>
+        <div class="tool-nombre">Audio y Sonido</div>
+        <p class="tool-desc">Agrega música, efectos y voz en off. Genera música con IA desde texto. Elimina ruido de fondo automáticamente.</p>
+      </div>
+      <div class="tool tool-rs">
+        <span class="tool-icon">📱</span>
+        <span class="tool-badge">Social</span>
+        <div class="tool-nombre">Programador Social</div>
+        <p class="tool-desc">Publica en Instagram, LinkedIn, Facebook y X. Genera pies de foto con IA en más de 45 idiomas.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ AUDIO INTERACTIVO ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">④ Elemento Multimedia — Audio</div>
+    <div class="sec-h2">NARRACIÓN EXPLICATIVA</div>
+    <div class="audio-bloque">
+      <h3>🎙️ ¿CÓMO USAR EL AUDIO EN ADOBE EXPRESS?</h3>
+      <p>Presiona el botón para escuchar la narración sobre la función de audio:</p>
+      <div class="audio-btns">
+        <button class="btn-play" onclick="hablar()">🔊 Reproducir narración</button>
+        <button class="btn-stop" onclick="detener()">⏹ Detener</button>
+      </div>
+      <p id="ast"></p>
+      <div class="audio-pasos">
+        <p>
+          <strong>Paso 1:</strong> Abre tu proyecto → selecciona <strong>Video / Publicación Animada</strong>.<br>
+          <strong>Paso 2:</strong> En la barra lateral selecciona <strong>"Sonido"</strong> → biblioteca de música libre de derechos.<br>
+          <strong>Paso 3:</strong> Graba tu <strong>voz directamente</strong> en el editor para narrar tu diseño.<br>
+          <strong>Paso 4:</strong> Genera <strong>música con IA</strong> escribiendo el estilo musical deseado.<br>
+          <strong>Paso 5:</strong> Ajusta volumen, sincroniza con animaciones y exporta como <strong>MP4</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ PASOS ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">⑤ Guía Rápida</div>
+    <div class="sec-h2">CÓMO EMPEZAR EN 5 PASOS</div>
+    <div class="pasos-grid">
+      <div class="paso">
+        <div class="paso-num">1</div>
+        <h4>Accede y regístrate</h4>
+        <p>express.adobe.com · Cuenta gratuita con correo o Google</p>
+      </div>
+      <div class="paso">
+        <div class="paso-num">2</div>
+        <h4>Explora la interfaz</h4>
+        <p>Menú, plantillas, herramientas de IA y biblioteca de recursos</p>
+      </div>
+      <div class="paso">
+        <div class="paso-num">3</div>
+        <h4>Elige plantilla</h4>
+        <p>Infografía, video, presentación o desde cero con IA Firefly</p>
+      </div>
+      <div class="paso">
+        <div class="paso-num">4</div>
+        <h4>Aplica multimedia</h4>
+        <p>Combina texto, imágenes IA, animaciones, video y audio</p>
+      </div>
+      <div class="paso">
+        <div class="paso-num">5</div>
+        <h4>Descarga y sube</h4>
+        <p>PNG, PDF o MP4 · Sube al Drive del curso con tu nombre</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ BENEFICIOS ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">⑥ Impacto Educativo</div>
+    <div class="sec-h2">BENEFICIOS CLAVE</div>
+    <div class="bens">
+      <div class="ben"><span class="ben-n">100+</span><div class="ben-t">Plantillas profesionales</div><div class="ben-s">Para proyectos educativos y multimedia</div></div>
+      <div class="ben"><span class="ben-n">45+</span><div class="ben-t">Idiomas soportados</div><div class="ben-s">Generación de textos y subtítulos con IA</div></div>
+      <div class="ben"><span class="ben-n">4×</span><div class="ben-t">Más velocidad</div><div class="ben-s">Firefly Model 3 vs versiones anteriores</div></div>
+      <div class="ben"><span class="ben-n">🎓</span><div class="ben-t">Para educación</div><div class="ben-s">Fortalece el pensamiento creativo digital</div></div>
+      <div class="ben"><span class="ben-n">🔒</span><div class="ben-t">Uso ético y seguro</div><div class="ben-s">IA entrenada responsablemente por Adobe</div></div>
+      <div class="ben"><span class="ben-n">☁️</span><div class="ben-t">Colaboración en nube</div><div class="ben-s">Trabajo en equipo en tiempo real</div></div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ RÚBRICA ══ -->
+  <div class="seccion" style="margin-top:32px;">
+    <div class="sec-titulo">⑦ Evaluación</div>
+    <div class="sec-h2">RÚBRICA DE CALIFICACIÓN</div>
+    <div class="rubrica">
+      <div class="rub-head">
+        <div>Criterio</div>
+        <div class="rh1">⭐ Excelente</div>
+        <div class="rh2">👍 Bueno</div>
+        <div class="rh3">🆗 Satisfactorio</div>
+        <div class="rh4">⚠️ Insuficiente</div>
+      </div>
+      <div class="rub-row">
+        <div class="rc">Exploración IA<br><span class="rpct">25%</span></div>
+        <div>Usa todas las herramientas efectiva y creativamente</div>
+        <div>Usa la mayoría de herramientas básicas</div>
+        <div>Pocas herramientas, con dificultad</div>
+        <div>No usa las herramientas correctamente</div>
+      </div>
+      <div class="rub-row">
+        <div class="rc">Creatividad<br><span class="rpct">25%</span></div>
+        <div>Diseño altamente original e innovador</div>
+        <div>Creativo, puede mejorar originalidad</div>
+        <div>Adecuado pero sin originalidad</div>
+        <div>Poco original, no refleja creatividad</div>
+      </div>
+      <div class="rub-row">
+        <div class="rc">Organización<br><span class="rpct">25%</span></div>
+        <div>Clara, lógica y bien estructurada</div>
+        <div>Organizada con áreas de mejora</div>
+        <div>Algunas partes confusas</div>
+        <div>Confusa y desorganizada</div>
+      </div>
+      <div class="rub-row">
+        <div class="rc">Participación<br><span class="rpct">25%</span></div>
+        <div>Argumenta claramente sus elecciones</div>
+        <div>Participa con argumentos básicos</div>
+        <div>Participación mínima</div>
+        <div>No participa ni justifica</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-left">
+      <strong>Adobe Express IA · Infografía Multimedia</strong>
+      Licenciatura en Informática y Medios Audiovisuales · Universidad de Córdoba
+    </div>
+    <div class="footer-right">
+      Docente: Kerwin Ochoa Cardozo<br>
+      Producción Multimedia · Semestre 7<br>
+      <strong>Ludis Álvarez · Juan Palomo · Luis González</strong>
+    </div>
+  </div>
+
+</div><!-- /infografia -->
+
+<script>
+function hablar(){
+  if(!window.speechSynthesis){alert('Tu navegador no soporta voz.');return;}
+  speechSynthesis.cancel();
+  const t=`Adobe Express IA es la herramienta de diseño multimedia de Adobe. Para agregar audio en Adobe Express, sigue estos pasos. Primero, abre tu proyecto y ve a Video o Publicación Animada. Segundo, selecciona Sonido en la barra lateral y explora la biblioteca de música libre de derechos. Tercero, graba tu propia voz directamente en el editor. Cuarto, genera música con inteligencia artificial escribiendo el estilo musical que deseas. Quinto, ajusta el volumen, sincroniza con las animaciones y exporta como MP4.`;
+  const u=new SpeechSynthesisUtterance(t);
+  u.lang='es-ES';u.rate=0.92;u.pitch=1.05;
+  const voices=speechSynthesis.getVoices();
+  const esp=voices.find(v=>v.lang.startsWith('es'));
+  if(esp)u.voice=esp;
+  u.onstart=()=>{document.getElementById('ast').textContent='🔊 Reproduciendo narración...';};
+  u.onend=()=>{document.getElementById('ast').textContent='✅ Narración completa.';};
+  speechSynthesis.speak(u);
+}
+function detener(){
+  speechSynthesis.cancel();
+  document.getElementById('ast').textContent='⏹ Audio detenido.';
+}
+speechSynthesis.getVoices();
+</script>
+</body>
+</html>
